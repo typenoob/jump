@@ -1,0 +1,32 @@
+# Build artifacts
+*.o
+*.exe
+src/*.o
+src/*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.idb
+*.ilk
+*.manifest
+
+# Object files
+*.obj
+
+# MSYS2 / MinGW
+*.o.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Debug
+*.log
